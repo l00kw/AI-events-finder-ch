@@ -25,11 +25,9 @@ Each entry says **what** changed, **why**, and **who it affects** (people browsi
   - **Scheduled scan**
     - Scheduled scan: now runs Monday and Friday at 05:32 Zurich time, all year (was 05:00 UTC, i.e. 06:00 Zurich in winter and 07:00 in summer). Instructions, model and notifications are unchanged.
 - **Why:**
-  - Why column moved: **To fill in:** why did you make this change?
-  - Online events view: **To fill in:** why did you make this change?
+  - Why column moved: why column gives rationale for viewer to determine relevance
+  - Online events view: some are relevant and can provide content not currently available in an in-person format.
   - Older events order and time zone: **To fill in:** why did you make this change?
-  - All columns view: **To fill in:** why did you make this change?
-  - Scan time: **To fill in:** why did you make this change?
 - **Affects:** People browsing see Why earlier in the public table, can open an online-only list, and see past events newest first; people copying the setup need the new view and column order; scan results now arrive at the same local time year-round. (check)
 
 ---
